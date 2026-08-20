@@ -1,0 +1,50 @@
+name: Profile card
+
+on:
+  schedule:
+    # Refresh the numbers on the card once a day.
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - assets/profile.json
+      - assets/ascii_art.txt
+      - scripts/generate_card.py
+      - .github/workflows/profile-card.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-card
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Render the card
+        env:
+          # PROFILE_TOKEN is an optional classic PAT with read:user — it also
+          # counts private contributions. Without it the card uses public data.
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_card.py
+
+      - name: Commit the card if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A assets
+          if git diff --staged --quiet; then
+            echo "card is already up to date"
+          else
+            git commit -m "chore: refresh profile card"
+            git push
+          fi

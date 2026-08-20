@@ -1,5 +1,10 @@
-<h1 align="center">Ahmed El-Khayyat</h1>
-<p align="center">CTO &nbsp;·&nbsp; Fintech &amp; Payments &nbsp;·&nbsp; Machine Learning</p>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/card-light.svg" />
+    <img src="./assets/card-dark.svg" alt="ahmed@elkhayyat — neofetch-style profile card" width="100%" />
+  </picture>
+</div>
 
 <p align="center">
   <a href="https://elkhayyat.me" target="_blank">
@@ -16,13 +21,6 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/PMP®-Certified-4B2E83?style=flat-square" alt="PMP certified" />
-  <img src="https://img.shields.io/badge/MIT-AI%2FML-A31F34?style=flat-square" alt="MIT AI/ML" />
-</p>
-
----
-
 ## About
 
 CTO with 11+ years of experience building software and scaling engineering teams, with a focus on
@@ -32,27 +30,6 @@ expertise in machine learning.
 
 - **Currently building** — MizaCapital &nbsp;·&nbsp; ezPayments &nbsp;·&nbsp; Qima &nbsp;·&nbsp; Agent-Isle
 - **Open to** — collaboration on impactful engineering and AI/ML projects
-
-## Tech Stack
-
-<table>
-  <tr>
-    <td><b>Languages</b></td>
-    <td>Python &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; Dart</td>
-  </tr>
-  <tr>
-    <td><b>Backend</b></td>
-    <td>Django &nbsp;·&nbsp; REST APIs</td>
-  </tr>
-  <tr>
-    <td><b>Frontend</b></td>
-    <td>React &nbsp;·&nbsp; Vue.js</td>
-  </tr>
-  <tr>
-    <td><b>Mobile</b></td>
-    <td>Flutter</td>
-  </tr>
-</table>
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" />
@@ -81,6 +58,32 @@ expertise in machine learning.
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=elkhayyat&radius=16&theme=react&area=true" width="100%" alt="Contribution activity graph" />
 </p>
+
+## How the card at the top works
+
+The card is a neofetch-style terminal panel rendered as two SVGs — one for GitHub's dark theme, one
+for light — and regenerated every day by a workflow, so the stats stay current.
+
+| Path | What it is |
+| --- | --- |
+| [`assets/profile.json`](assets/profile.json) | Every label and value on the card. Edit this to change what it says. |
+| [`assets/ascii_art.txt`](assets/ascii_art.txt) | The ASCII art in the left panel. |
+| [`scripts/generate_card.py`](scripts/generate_card.py) | Fetches the stats and renders `card-dark.svg` / `card-light.svg`. |
+| [`scripts/ascii_art.py`](scripts/ascii_art.py) | Turns any image into ASCII art, if you'd rather use a picture. |
+| [`.github/workflows/profile-card.yml`](.github/workflows/profile-card.yml) | Daily refresh, plus a rerun whenever the config or script changes. |
+
+Render it locally:
+
+```bash
+GITHUB_TOKEN=<a token with read:user> python3 scripts/generate_card.py
+```
+
+Values in `profile.json` may reference any stat as a placeholder — `{repos}`, `{stars}`,
+`{commits}`, `{followers}`, `{prs}`, `{issues}`, `{contributed}`, `{top_languages}` and
+`{github_age}`. Without a token the script falls back to the last numbers cached in
+`assets/stats.json`, so the card still renders. Private contributions are only counted when the
+repository has a `PROFILE_TOKEN` secret holding a PAT with the `read:user` scope; otherwise the
+workflow uses the built-in token and public data.
 
 ## Contact
 

@@ -1,0 +1,103 @@
+{
+  "login": "elkhayyat",
+  "user": "ahmed",
+  "host": "elkhayyat",
+  "title": "ahmed@elkhayyat: ~",
+  "art": "assets/ascii_art.txt",
+  "art_columns": 47,
+  "fields": [
+    {
+      "label": "Name",
+      "value": "Ahmed El-Khayyat"
+    },
+    {
+      "label": "Role",
+      "value": "CTO · 11+ years shipping software"
+    },
+    {
+      "label": "Focus",
+      "value": "Fintech, Payments, Machine Learning"
+    },
+    {
+      "label": "Uptime",
+      "value": "{github_age} on GitHub"
+    },
+    {
+      "label": "Building",
+      "value": "MizaCapital, ezPayments, Qima, Agent-Isle"
+    },
+    {
+      "label": "Certified",
+      "value": "PMP® · MIT Applied AI/ML"
+    },
+    {
+      "label": "Editor",
+      "value": "PyCharm, VS Code, Claude Code"
+    },
+    {
+      "section": "Stack"
+    },
+    {
+      "label": "Languages.Programming",
+      "value": "Python, TypeScript, JavaScript, Dart"
+    },
+    {
+      "label": "Languages.Backend",
+      "value": "Django, DRF, Celery, PostgreSQL"
+    },
+    {
+      "label": "Languages.Frontend",
+      "value": "React, Vue.js, Next.js"
+    },
+    {
+      "label": "Languages.Mobile",
+      "value": "Flutter"
+    },
+    {
+      "label": "Languages.Real",
+      "value": "Arabic, English"
+    },
+    {
+      "label": "Infra",
+      "value": "Docker, Linux, CI/CD, AWS"
+    },
+    {
+      "section": "Contact"
+    },
+    {
+      "label": "Email",
+      "value": "info@elkhayyat.me"
+    },
+    {
+      "label": "Website",
+      "value": "elkhayyat.me"
+    },
+    {
+      "label": "LinkedIn",
+      "value": "in/elkhayyat"
+    },
+    {
+      "label": "X",
+      "value": "@AHMEDELKHAYYAT"
+    },
+    {
+      "section": "GitHub Stats"
+    },
+    {
+      "label": "Repos",
+      "value": "{repos} {{Contributed: {contributed}}} | Stars: {stars}"
+    },
+    {
+      "label": "Commits",
+      "value": "{commits} | Followers: {followers}"
+    },
+    {
+      "label": "Pull Requests",
+      "value": "{prs} | Issues: {issues}"
+    },
+    {
+      "label": "Top Languages",
+      "value": "{top_languages}"
+    }
+  ]
+}
